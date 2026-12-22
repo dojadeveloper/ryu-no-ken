@@ -69,6 +69,16 @@
     )
     .join("");
 
+  // Oculta secciones sin contenido (y su enlace en el menú)
+  const ocultar = (id) => {
+    $("#" + id).hidden = true;
+    $$(`a[href="#${id}"]`).forEach((a) => (a.closest("li") || a).remove());
+  };
+  if (!PERSONAJES.length) ocultar("personajes");
+  if (!NOVEDADES.length) ocultar("novedades");
+  // Con un solo capítulo basta el destacado
+  if (caps.length < 2) $("[data-lista]").hidden = true;
+
   // Personajes
   $("[data-personajes]").innerHTML = PERSONAJES.map(
     (p) => `

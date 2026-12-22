@@ -9,9 +9,9 @@ const SERIE = {
   autor: "Nombre del autor",
   estado: "En publicación",
   generos: ["Acción", "Artes marciales", "Fantasía"],
-  // Texto provisional: reemplázalo por la sinopsis real.
+  // Reemplázalo por la sinopsis real cuando la tengas.
   sinopsis:
-    "En una tierra donde los antiguos dragones dejaron su fuerza encerrada en técnicas de combate olvidadas, un joven sin escuela ni maestro descubre que su puño despierta algo que debería seguir dormido.",
+    "Toda historia empieza con una leyenda. La de Ryu No Ken empieza con dos dragones.",
   portada: "", // ej: "assets/portada.jpg"
   redes: {
     instagram: "#",
@@ -31,36 +31,18 @@ const SERIE = {
 const CAPITULOS = [
   {
     num: 1,
-    titulo: "El puño sin escuela",
-    fecha: "2026-11-01",
+    titulo: "La leyenda de los dragones gemelos",
+    fecha: "2026-12-22",
     portada: "",
     paginas: [], // ej: ["assets/capitulos/01/01.jpg", "assets/capitulos/01/02.jpg"]
   },
-  {
-    num: 2,
-    titulo: "Escamas bajo la piel",
-    fecha: "2026-11-22",
-    portada: "",
-    paginas: [],
-  },
-  {
-    num: 3,
-    titulo: "El dojo en ruinas",
-    fecha: "2026-12-13",
-    portada: "",
-    paginas: [],
-  },
 ];
 
-const PERSONAJES = [
-  { nombre: "Protagonista", rol: "Heredero del puño", descripcion: "Descripción breve del personaje.", imagen: "" },
-  { nombre: "Rival", rol: "Discípulo de la escuela Tora", descripcion: "Descripción breve del personaje.", imagen: "" },
-  { nombre: "Maestra", rol: "Guardiana del templo", descripcion: "Descripción breve del personaje.", imagen: "" },
-  { nombre: "Antagonista", rol: "El que busca al dragón", descripcion: "Descripción breve del personaje.", imagen: "" },
-];
+/*  Si una lista está vacía, su sección no aparece en la página.
+    Ejemplo de personaje:
+    { nombre: "Nombre", rol: "Rol", descripcion: "Descripción breve.", imagen: "assets/personajes/nombre.png" } */
+const PERSONAJES = [];
 
 const NOVEDADES = [
-  { fecha: "2026-12-13", titulo: "Capítulo 3 disponible", texto: "El tercer capítulo ya se puede leer gratis en el lector." },
-  { fecha: "2026-12-01", titulo: "Bocetos del diseño de personajes", texto: "Comparto el proceso detrás del protagonista y su rival." },
-  { fecha: "2026-11-01", titulo: "Arranca Ryu No Ken", texto: "Bienvenidos. Nuevo capítulo cada tres semanas." },
+  { fecha: "2026-12-22", titulo: "Comienza la leyenda", texto: "Ryu No Ken abre con su primer capítulo: «La leyenda de los dragones gemelos»." },
 ];
