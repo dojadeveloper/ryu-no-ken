@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capítulo — Ryu No Ken</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="lector-body">
+  <div class="progreso" data-progreso></div>
+
+  <header class="lector-barra" data-barra>
+    <div class="contenedor lector-barra__fila">
+      <div class="lector-barra__info">
+        <a href="index.html" class="logo" aria-label="Volver al inicio"><span class="logo__sello" aria-hidden="true">龍</span></a>
+        <div class="lector-barra__titulo" data-titulo></div>
+      </div>
+      <div class="lector-barra__controles">
+        <button class="icono-btn" data-prev aria-label="Capítulo anterior">‹ <span class="ocultar-movil">Ant.</span></button>
+        <select class="selector" data-selector aria-label="Elegir capítulo"></select>
+        <button class="icono-btn" data-next aria-label="Capítulo siguiente"><span class="ocultar-movil">Sig.</span> ›</button>
+        <button class="icono-btn ocultar-movil" data-modo title="Cambiar modo de lectura">Página</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="paginas" data-paginas aria-live="polite"></div>
+    <p class="contador" data-contador></p>
+
+    <section class="lector-fin">
+      <h2 data-fin-titulo>Fin del capítulo</h2>
+      <p data-fin-texto></p>
+      <div class="lector-fin__acciones">
+        <a class="boton boton--rojo" href="#" data-fin-next>Siguiente capítulo</a>
+        <a class="boton boton--borde" href="index.html#capitulos">Todos los capítulos</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/reader.js"></script>
+</body>
+</html>

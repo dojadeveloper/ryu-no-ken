@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryu No Ken — Manga independiente</title>
+  <meta name="description" content="Ryu No Ken, manga independiente de artes marciales y fantasía. Lee todos los capítulos gratis.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="contenedor header__fila">
+      <a href="index.html" class="logo" aria-label="Ryu No Ken, inicio">
+        <span class="logo__sello" aria-hidden="true">龍</span> Ryu No Ken
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#capitulos">Capítulos</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#autor">Autor</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#apoyo">Apoyar</a>
+      </nav>
+      <a href="capitulo.html?cap=1" class="boton boton--rojo boton--chico" data-ultimo-link>Leer</a>
+      <button class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main id="principal">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__fondo" aria-hidden="true"></div>
+      <div class="hero__kanji" aria-hidden="true">龍</div>
+      <div class="contenedor hero__grid">
+        <div>
+          <span class="etiqueta" data-serie="estado">En publicación</span>
+          <h1 class="hero__titulo">Ryu<span>No Ken</span></h1>
+          <p class="hero__sinopsis" data-serie="sinopsis"></p>
+          <div class="hero__meta" data-generos></div>
+          <div class="hero__acciones">
+            <a href="capitulo.html?cap=1" class="boton boton--rojo">Empezar a leer</a>
+            <a href="#" class="boton boton--borde" data-ultimo-link>Último capítulo</a>
+          </div>
+        </div>
+        <div class="hero__portada">
+          <div class="portada" data-portada></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULOS -->
+    <section class="seccion trama" id="capitulos">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2 class="titulo-seccion"><small>Nuevo capítulo</small>Último lanzamiento</h2>
+        </div>
+        <div data-ultimo></div>
+
+        <div class="seccion__cabecera" style="margin-top:5rem">
+          <h2 class="titulo-seccion"><small>Lee gratis</small>Todos los capítulos</h2>
+          <span class="enlace-ver" data-total></span>
+        </div>
+        <div class="capitulos" data-capitulos></div>
+      </div>
+    </section>
+
+    <!-- PERSONAJES -->
+    <section class="seccion seccion--papel" id="personajes">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2 class="titulo-seccion"><small>Elenco</small>Personajes</h2>
+        </div>
+        <div class="personajes" data-personajes></div>
+      </div>
+    </section>
+
+    <!-- AUTOR -->
+    <section class="seccion" id="autor">
+      <div class="contenedor autor">
+        <div class="autor__foto"><div class="mini-vacia">筆</div></div>
+        <div class="autor__texto">
+          <h2 class="titulo-seccion"><small>Detrás del manga</small><span data-serie="autor"></span></h2>
+          <p>Ryu No Ken es un proyecto independiente, escrito y dibujado de principio a fin por una sola persona. Aquí va una breve biografía: de dónde vienes, qué te inspiró y cómo trabajas cada capítulo.</p>
+          <p>Cada página se publica gratis en este sitio. Si te gusta la historia, la mejor forma de ayudar es compartirla.</p>
+          <div class="hero__acciones" style="margin-top:2rem">
+            <a href="#" class="boton boton--borde boton--chico" data-red="instagram">Instagram</a>
+            <a href="#" class="boton boton--borde boton--chico" data-red="x">X</a>
+            <a href="#" class="boton boton--borde boton--chico" data-red="tiktok">TikTok</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOVEDADES -->
+    <section class="seccion" id="novedades">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2 class="titulo-seccion"><small>Blog</small>Novedades</h2>
+        </div>
+        <div class="novedades" data-novedades></div>
+      </div>
+    </section>
+
+    <!-- APOYO -->
+    <section class="seccion seccion--purpura" id="apoyo">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2 class="titulo-seccion"><small style="color:#fff">Únete al dojo</small>Apoya el manga</h2>
+        </div>
+        <div class="apoyo">
+          <div class="apoyo__item">
+            <span class="badge">Ko-fi</span>
+            <h3>Invítame un café</h3>
+            <p>Un aporte único ayuda a cubrir el tiempo y los materiales de cada capítulo.</p>
+            <a href="#" class="boton boton--borde boton--chico" data-red="kofi">Apoyar</a>
+          </div>
+          <div class="apoyo__item">
+            <span class="badge">Tienda</span>
+            <h3>Láminas y tomos</h3>
+            <p>Impresiones firmadas, stickers y, más adelante, el tomo físico del primer arco.</p>
+            <a href="#" class="boton boton--borde boton--chico">Próximamente</a>
+          </div>
+          <div class="apoyo__item">
+            <span class="badge">Encargos</span>
+            <h3>Comisiones</h3>
+            <p>Ilustraciones por encargo en el estilo de Ryu No Ken. Escríbeme para cotizar.</p>
+            <a href="mailto:contacto@ejemplo.com" class="boton boton--borde boton--chico">Escribir</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOLETÍN -->
+    <section class="seccion trama">
+      <div class="contenedor boletin">
+        <h2 class="titulo-seccion"><small>Boletín</small>Entérate antes que nadie</h2>
+        <div>
+          <form class="boletin__form" data-boletin>
+            <label for="correo" class="saltar">Correo electrónico</label>
+            <input id="correo" type="email" name="email" placeholder="tu@correo.com" required autocomplete="email">
+            <button type="submit" class="boton boton--rojo">Suscribirme</button>
+          </form>
+          <p class="boletin__aviso" data-boletin-aviso>Un correo por capítulo nuevo. Nada más.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__fila">
+        <div>
+          <a href="index.html" class="logo"><span class="logo__sello" aria-hidden="true">龍</span> Ryu No Ken</a>
+          <p class="footer__lema">Manga independiente de artes marciales y fantasía.</p>
+        </div>
+        <div>
+          <h4>Leer</h4>
+          <ul>
+            <li><a href="capitulo.html?cap=1">Capítulo 1</a></li>
+            <li><a href="#capitulos">Todos los capítulos</a></li>
+            <li><a href="#personajes">Personajes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sígueme</h4>
+          <ul>
+            <li><a href="#" data-red="instagram">Instagram</a></li>
+            <li><a href="#" data-red="x">X</a></li>
+            <li><a href="#" data-red="tiktok">TikTok</a></li>
+            <li><a href="#" data-red="kofi">Ko-fi</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <span>© <span data-anio></span> Ryu No Ken · <span data-serie="autor"></span>. Todos los derechos reservados.</span>
+        <span>Hecho a mano, página por página.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
